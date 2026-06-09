@@ -17,7 +17,7 @@ export default defineConfig({
       '/api': {
         target: BACKEND,
         changeOrigin: true,
-        secure: false, // Laragon uses a self-signed certificate
+        secure: true,
       },
     },
   },
