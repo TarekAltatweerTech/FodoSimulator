@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // The backend served by Laragon. The dev server proxies /api to it
 // so the browser talks to the same origin (no CORS, custom `lang` header works).
-const BACKEND = 'https://healthy_kitchen_backend.test'
+const BACKEND = 'https://healthyk.altatweer.dev'
 
 export default defineConfig({
   plugins: [react()],
