@@ -108,7 +108,7 @@ export async function sendVoiceChat({ audio, conversationId, token, lang = 'ar' 
   try {
     res = await fetch(`${API_BASE}/ai/chat/voice`, { method: 'POST', headers, body: form })
   } catch {
-    throw new Error('تعذّر الاتصال بالخادم. تأكد أن المشروع يعمل على Laragon.')
+    throw new Error('تعذّر الاتصال بالخادم. تأكد أن المشروع يعمل على .')
   }
 
   let json = null

@@ -51,9 +51,8 @@ export default function Home({ auth, userName, onLogout, onOpenChat }) {
             تبدأ بـ <span className="underline">محادثة</span> مع{' '}
             <span className="accent">شيف فودو</span>.
           </h1>
-
           <p className="lead">
-            مرحبًا {name.split(' ')[0]} 🌿 — اسأل المساعد الذكي عن سعرات وجبتك،
+            مرحبًا {name.split(' ')[0]} 🌿 — اسأل كوتش المساعد الصحي عن سعرات وجبتك،
             اطلب اقتراحات تناسب خطتك الغذائية، أو بدّل طبقًا في ثوانٍ. كل ذلك من هاتفك،
             في أي وقت.
           </p>

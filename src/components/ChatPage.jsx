@@ -54,7 +54,7 @@ export default function ChatPage({ auth, userName, onBack }) {
           </svg>
           رجوع للمطبخ
         </button>
-        <span className="chatpage__title">محادثة شيف فودو</span>
+        <span className="chatpage__title">محادثة كوتش فودو</span>
       </div>
 
       <div className="chatpage__inner">

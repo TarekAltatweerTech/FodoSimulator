@@ -2,10 +2,10 @@ import { useState, useRef, useEffect, useCallback } from 'react'
 import { sendChat, sendVoiceChat, getMessages } from '../api.js'
 
 const SUGGESTIONS = [
-  'كم سعرة في وجبة اليوم؟',
-  'اقترح لي وجبة عشاء خفيفة',
-  'ما هي خطتي الغذائية؟',
-  'بدّل طبق الغداء',
+  'اريد نوع اشتراكي',
+  'اريد استبدال وجباتي',
+  'اريد تجميد بعض ايام',
+  'اريد معرفة طلباتي',
 ]
 
 function clockNow() {
@@ -33,7 +33,7 @@ function formatWhen(dt) {
 function welcome(firstName) {
   return {
     role: 'assistant',
-    content: `أهلاً ${firstName}! 👨‍🍳 أنا شيف فودو، مساعدك الغذائي.\nاسألني عن سعراتك، وجباتك، أو خطتك — وسأساعدك فورًا.`,
+    content: `أهلاً ${firstName}! 👨‍🍳 أنا كوتش فودو، مساعدك الغذائي.\nاسألني عن سعراتك، وجباتك، أو خطتك — وسأساعدك فورًا.`,
     time: clockNow(),
   }
 }
@@ -282,7 +282,7 @@ export default function PhoneChat({
       role={preview ? 'button' : undefined}
       tabIndex={preview ? 0 : undefined}
       onKeyDown={preview ? (e) => (e.key === 'Enter' || e.key === ' ') && onOpen?.() : undefined}
-      aria-label={preview ? 'افتح محادثة شيف فودو' : undefined}
+      aria-label={preview ? 'افتح محادثة كوتش فودو' : undefined}
     >
       <div className="phone__screen">
         <div className="island" />

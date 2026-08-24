@@ -46,7 +46,7 @@ export default function App() {
       {/* Floating chat button — always visible on the home view */}
       <button className="fab" onClick={() => setView('chat')} aria-label="تحدّث مع شيف فودو">
         <span className="fab__badge">1</span>
-        <span className="fab__label">تحدّث مع شيف فودو 👨‍🍳</span>
+        <span className="fab__label">تحدّث مع كوتش فودو 👨‍🍳</span>
         <svg className="fab__icon" viewBox="0 0 24 24" aria-hidden="true">
           {/* chat bubble */}
           <path
